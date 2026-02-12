@@ -3,8 +3,8 @@
     "bindings": {
       "alt-i": "workspace::ToggleRightDock",
       "alt-t": "workspace::NewTerminal",
-      "shift-alt-t": "workspace::NewCenterTerminal",
-    },
+      "shift-alt-t": "workspace::NewCenterTerminal"
+    }
   },
   {
     "context": "VimControl && !menu",
@@ -27,14 +27,14 @@
       "space f": "file_finder::Toggle",
       "ctrl-l": "pane::ActivateNextItem",
       "ctrl-h": "pane::ActivatePreviousItem",
-      "cmd+Enter": "project_panel::ToggleFocus",
-    },
+      "cmd+Enter": "project_panel::ToggleFocus"
+    }
   },
   {
     "context": "Workspace",
     "bindings": {
-      "cmd-t": "workspace::NewCenterTerminal",
-    },
+      "cmd-t": "workspace::NewCenterTerminal"
+    }
   },
   {
     "context": "ProjectPanel && not_editing",
@@ -46,8 +46,8 @@
       "d": "project_panel::Delete",
       "x": "project_panel::Cut",
       "p": "project_panel::Paste",
-      "D": ["project_panel::Delete", { "skip_prompt": true }],
-    },
+      "D": ["project_panel::Delete", { "skip_prompt": true }]
+    }
   },
   {
     "context": "Workspace",
@@ -58,21 +58,19 @@
       "alt-w l": "workspace::ActivatePaneRight",
 
       "alt-w H": "workspace::SwapPaneLeft",
-      "alt-w L": "workspace::SwapPaneRight",
-    },
+      "alt-w L": "workspace::SwapPaneRight"
+    }
   },
   {
     "context": "Editor && vim_mode == visual && !VimWaiting && !VimObject",
     "bindings": {
-      "p": ["vim::Paste", { "preserve_clipboard": true }],
-    },
+      "p": ["vim::Paste", { "preserve_clipboard": true }]
+    }
   },
   {
     "context": "((FileFinder || FileFinder > Picker > Editor) || FileFinder > Picker > menu)",
     "bindings": {
-      "cmd-shift-p": "command_palette::Toggle",
-    },
-  },
+      "cmd-shift-p": "command_palette::Toggle"
+    }
+  }
 ]
-
-

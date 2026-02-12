@@ -3,10 +3,7 @@
   "use_system_path_prompts": false,
   "disable_ai": true,
   "vim_mode": true,
-  // "ui_font_size": 20,
-  // "buffer_font_size": 16,
   "base_keymap": "VSCode",
-  // "buffer_font_family": "MonaLisa",
   "buffer_font_family": "MonoLisa",
   "buffer_font_features": {
     "calt": true,
@@ -23,23 +20,22 @@
     "ss13": true,
     "ss16": true,
     "ss15": true,
-    "ss17": true,
+    "ss17": true
   },
   "relative_line_numbers": "enabled",
   "cursor_blink": false,
   "cursor_shape": "block",
-  // "buffer_line_height": { "custom": 1.4 },
   "theme": {
     "mode": "system",
     "light": "Gruvbox Light",
-    "dark": "Gruvbox Dark Soft",
+    "dark": "Gruvbox Dark Soft"
   },
   "vim": {
-    "use_system_clipboard": "never",
+    "use_system_clipboard": "never"
   },
 
   "scrollbar": {
-    "show": "always",
+    "show": "always"
   },
   "terminal": {
     "dock": "right",
@@ -62,17 +58,14 @@
       "ss13": true,
       "ss16": true,
       "ss15": true,
-      "ss17": true,
-    },
+      "ss17": true
+    }
   },
   "inlay_hints": {
-    "enabled": false,
+    "enabled": false
   },
-  // "minimap": {
-  //   "show": "always"
-  // },
   "agent": {
-    "enabled": false,
+    "enabled": false
   },
   "diagnostics": {
     "button": true,
@@ -82,153 +75,50 @@
       "update_debounce_ms": 130,
       "padding": 4,
       "min_column": 0,
-      "max_severity": null,
-    },
+      "max_severity": null
+    }
   },
-  // "collaboration_panel": {
-  //   "dock": "right"
-  // },
-  // "outline_panel": {
-  //   "dock": "right"
-  // },
-  // "icon_theme": "Bearded Icon Theme",
-  // "edit_predictions": {
-  //   "enabled": true,
-  //   "mode": "eager",
-  //   "enabled_in_text_threads": true
-  // },
-  // "show_edit_predictions": true,
-  // "inlay_hints": {
-  //   "enabled": true,
-  //   "show_parameter_hints": true,
-  //   "edit_debounce_ms": 500,
-  //   "show_type_hints": false
-  // },
   "features": {
-    "edit_prediction_provider": "none",
+    "edit_prediction_provider": "none"
   },
-  // "theme": "Zed Legacy: Solarized Dark",
-  // "ui_font_size": 20,
-  // "buffer_font_family": "MonoLisa",
-  // "buffer_font_size": 17.0,
-  // "vim_mode": true,
-  // "vim": {
-  //   "use_multiline_find": true,
-  //   "use_system_clipboard": "always",
-  //   "toggle_relative_line_numbers": false
-  // },
-  // "indent_guides": {
-  //   "enabled": false
-  // },
-  // "file_scan_exclusions": [
-  // "node_modules",
-  // ".vscode",
-  // ".DS_Store",
-  // "package-lock.json"
-  // ],
-  // "show_completions_on_input": true,
-  // "terminal": {
-  //   "shell": {
-  //     "program": "/bin/zsh"
-  //   },
-  //   "font_family": "Hack Nerd Font",
-  //   "line_height": {
-  //     "custom": 1.15
-  //   },
-  //   "font_size": 16,
-  //   "working_directory": "current_project_directory"
-  // },
-  // "base_keymap": "VSCode",
-  // "current_line_highlight": "gutter",
-  // "tabs": {
-  //   "git_status": true,
-  //   "file_icons": true
-  // },
-  // "project_panel": {
-  //   "auto_reveal_entries": true,
-  //   "folder_icons": true,
-  //   "default_width": 300,
-  //   "auto_fold_dirs": true
-  // },
   "use_autoclose": true,
   "languages": {
     "TypeScript": {
       "code_actions_on_format": {
-        "source.organizeImports": true,
-      },
+        "source.organizeImports": true
+      }
     },
     "TSX": {
       "inlay_hints": {
-        "show_type_hints": false,
+        "show_type_hints": false
       },
       "code_actions_on_format": {
-        "source.organizeImports": true,
-      },
+        "source.organizeImports": true
+      }
     },
 
     "SCSS": {
       "formatter": "prettier",
-      "language_servers": ["tailwindcss-language-server", "..."],
+      "language_servers": ["tailwindcss-language-server", "..."]
     },
     "CSS": {
-      "formatter": "prettier",
+      "formatter": "prettier"
     },
-    // "JavaScript": {
-    //   "show_edit_predictions": true,
-    //   "formatter": "prettier",
-    //   "code_actions_on_format": {
-    //     "source.fixAll.eslint": true,
-    //     "source.removeUnusedImports.ts": true,
-    //     "source.organizeImports": true
-    //   }
-    // },
-    // "JSX": {
-    //   "formatter": "prettier",
-    //   "code_actions_on_format": {
-    //     "source.fixAll.eslint": true,
-    //     "source.removeUnusedImports.ts": true,
-    //     "source.organizeImports": true
-    //   }
-    // },
     "Rust": {
       "inlay_hints": {
-        "enabled": true,
-      },
+        "enabled": true
+      }
     },
-    // "TypeScript": {
-    //   "formatter": "prettier",
-    //   "inlay_hints": {
-    //     "enabled": true
-    //   },
-    //   "code_actions_on_save": {
-    //     // "source.fixAll.eslint": true,
-    //     // "source.removeUnusedImports.ts": true,
-    //     "source.organizeImports": true
-    //   }
-    // },
     "JSON": {
-      "formatter": "prettier",
-    },
-    // "TSX": {
-    //   "formatter": "prettier",
-    //   "inlay_hints": {
-    //     "enabled": false
-    //   },
-    //   "code_actions_on_save": {
-    //     "source.fixAll.tslint": true,
-    //     "source.removeUnusedImports.ts": true,
-    //     "source.organizeImports": true
-    //   }
-    // }
+      "formatter": "prettier"
+    }
   },
   "git": {
     "git_gutter": "tracked_files",
     "inline_blame": {
       "delay_ms": 600,
-      "enabled": true,
-    },
+      "enabled": true
+    }
   },
-  "bottom_dock_layout": "contained",
+  "bottom_dock_layout": "contained"
 }
-
-
