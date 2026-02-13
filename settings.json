@@ -38,7 +38,7 @@
     "show": "always"
   },
   "terminal": {
-    "dock": "right",
+    "dock": "left",
     "font_size": 16,
     "shell": "system",
     "line_height": "comfortable",
@@ -78,8 +78,9 @@
       "max_severity": null
     }
   },
-  "features": {
-    "edit_prediction_provider": "none"
+  "icon_theme": "Material Icon Theme",
+  "project_panel": {
+    "dock": "right"
   },
   "use_autoclose": true,
   "languages": {
